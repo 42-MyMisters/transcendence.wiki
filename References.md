@@ -5,7 +5,7 @@
 
 [코어 자바스크립트](https://ko.javascript.info/)
 
-https://developer.mozilla.org/en-US/docs/Web/JavaScript
+[mdn web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
 [Node.JS](https://nodejs.org/en/docs/)
 
