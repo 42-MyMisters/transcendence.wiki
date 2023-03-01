@@ -23,4 +23,10 @@ https://caniuse.com/
 
 ---
 
+# OAuth
+
+[42 API](https://api.intra.42.fr/apidoc)
+
+---
+
 # Other
