@@ -1,5 +1,7 @@
 # OAuth
 [42 API](https://api.intra.42.fr/apidoc/guides/getting_started)
+
+### e.g
 ```
 grant_type    =   "authorization_code"
 code          =
