@@ -21,12 +21,15 @@ https://kangax.github.io/compat-table/es6/
 
 https://caniuse.com/
 
----
 
 # OAuth
-
 [42 API](https://api.intra.42.fr/apidoc)
 
----
+
+# TypeORM
+[Nest.js Database](https://docs.nestjs.com/techniques/database)
+
+[TypeOrm Data Source Options](https://typeorm.io/data-source-options#postgres--cockroachdb-data-source-options)
+
 
 # Other
