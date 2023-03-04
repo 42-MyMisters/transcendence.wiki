@@ -23,6 +23,8 @@ https://caniuse.com/
 # OAuth
 [42 API](https://api.intra.42.fr/apidoc)
 
+[Nest.js Authentication](https://docs.nestjs.com/security/authentication)
+
 
 # TypeORM
 [Nest.js Database](https://docs.nestjs.com/techniques/database)
