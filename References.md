@@ -29,5 +29,7 @@ https://caniuse.com/
 # TypeORM
 [Nest.js Database](https://docs.nestjs.com/techniques/database)
 
+[TypeORM.io](https://typeorm.io/)
+
 [TypeOrm Data Source Options](https://typeorm.io/data-source-options#postgres--cockroachdb-data-source-options)
 
