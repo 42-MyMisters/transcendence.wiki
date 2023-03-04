@@ -31,5 +31,3 @@ https://caniuse.com/
 
 [TypeOrm Data Source Options](https://typeorm.io/data-source-options#postgres--cockroachdb-data-source-options)
 
-
-# Other
