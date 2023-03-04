@@ -1,1 +1,1 @@
-[![Logo](https://readme-typing-svg.demolab.com?font=Fira+Code&size=42&duration=2424&pause=6000&width=800&height=80&lines=Welcome!+My+Misters's+Wiki)](https://42-mymisters.github.io/)
+[![Logo](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2424&pause=6000&width=400&height=40&lines=Welcome!+My+Misters's+Wiki)](https://42-mymisters.github.io/)
