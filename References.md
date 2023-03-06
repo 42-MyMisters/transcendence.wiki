@@ -13,17 +13,24 @@
 
 [npmjs](http://npmjs.org)
 
+[TypeScript](https://www.typescriptlang.org/docs/)
+
+<br>
 
 # Browser Feature
 https://kangax.github.io/compat-table/es6/
 
 https://caniuse.com/
 
+<br>
+
 
 # OAuth
 [42 API](https://api.intra.42.fr/apidoc)
 
 [Nest.js Authentication](https://docs.nestjs.com/security/authentication)
+
+<br>
 
 
 # TypeORM
@@ -32,4 +39,6 @@ https://caniuse.com/
 [TypeORM.io](https://typeorm.io/)
 
 [TypeOrm Data Source Options](https://typeorm.io/data-source-options#postgres--cockroachdb-data-source-options)
+
+<br>
 
