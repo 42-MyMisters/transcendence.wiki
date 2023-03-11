@@ -3,12 +3,12 @@
 
 ### e.g
 ```
-grant_type    =   "authorization_code"
+grant_type    =   "authorization_code" | "client_credentials"
 code          =
 client_id     =
 client_secret =
 redirect_uri  =
-scope         =
+scope         =   "public"
 
 access_token  = 42804d1f2480c240f94d8f24b45b318e4bf42e742f0c06a42c6f4242787af42d
 token_type    = bearer
